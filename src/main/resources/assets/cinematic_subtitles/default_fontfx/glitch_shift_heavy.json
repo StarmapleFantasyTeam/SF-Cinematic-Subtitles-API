@@ -1,0 +1,16 @@
+{
+  "id": "glitch_shift_heavy",
+  "kind": "glitch_shift",
+  "extends": "glitch_shift",
+  "mode": "cpu",
+  "period": 1.1,
+  "burst": 0.55,
+  "chroma": 2.6,
+  "tear_px": 26,
+  "tear_count": 5,
+  "tear_window": 0.09,
+  "jitter": 1.6,
+  "flicker": 0.3,
+  "glow": 1.8,
+  "chroma_alpha": 0.75
+}

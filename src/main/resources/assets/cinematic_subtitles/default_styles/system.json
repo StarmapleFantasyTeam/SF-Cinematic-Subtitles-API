@@ -1,0 +1,35 @@
+{
+  "type": "system",
+  "font": {
+    "source": "game_native",
+    "size": 18,
+    "color": "#8BE9FD",
+    "outline_color": "#06202B",
+    "outline_width": 1,
+    "glow": true,
+    "glow_color": "#2CE8F5",
+    "glow_radius": 3
+  },
+  "layout": {
+    "mode": "horizontal",
+    "anchor": "top_center",
+    "offset_x": 0,
+    "offset_y": 24,
+    "line_spacing": 8,
+    "char_spacing": 1
+  },
+  "entry_animation": {
+    "preset": "glitch",
+    "duration": 700,
+    "params": {
+      "amplitude": 4
+    }
+  },
+  "exit_animation": {
+    "preset": "glitch",
+    "duration": 400,
+    "params": {
+      "amplitude": 3
+    }
+  }
+}

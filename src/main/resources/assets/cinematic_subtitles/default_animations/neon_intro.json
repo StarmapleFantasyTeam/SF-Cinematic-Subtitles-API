@@ -1,0 +1,6 @@
+{
+  "id": "neon_intro",
+  "entry": { "preset": "neon_flicker", "duration": 900, "params": { "flicker_count": 3, "stable_brightness": 1.0 } },
+  "exit":  { "preset": "fade_out", "duration": 400 },
+  "idle":  { "preset": "shimmer", "band_width": 3, "gap": 8, "speed_tick": 0.3, "color": "#FFFFFF" }
+}

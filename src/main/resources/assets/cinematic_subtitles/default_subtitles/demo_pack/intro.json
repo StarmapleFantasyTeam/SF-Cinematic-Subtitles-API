@@ -1,0 +1,9 @@
+{
+  "id": "demo_pack/intro",
+  "type": "dialogue",
+  "entries": [
+    { "start": 0.5, "end": 3.5, "lang": "cinematic_subtitles.demo.json_line1" },
+    { "start": 4.0, "end": 7.5, "text": { "lang": "cinematic_subtitles.demo.json_line2" } },
+    { "start": 8.0, "end": 12.0, "text": "{#FFE082}[JSON] {lang:cinematic_subtitles.demo.json_line3}{-end}" }
+  ]
+}

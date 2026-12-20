@@ -1,0 +1,50 @@
+{
+  "_comment": "v0.2.5 关键帧演示：时间轴上自定义 移动/缩放/旋转/渐变 关键帧（像剪辑软件的关键帧面板）",
+  "type": "keyframe_demo",
+  "font": {
+    "size": 26,
+    "color": "#FFE082",
+    "outline_color": "#3E2723",
+    "outline_width": 1
+  },
+  "layout": {
+    "anchor": "bottom_center",
+    "offset_y": -140,
+    "line_spacing": 8
+  },
+  "keyframes": [
+    { "time": 0.0, "dy": 26, "alpha": 0.0, "scale": 0.6, "rotation": -6, "easing": "ease_out" },
+    { "time": 0.8, "dy": 0, "alpha": 1.0, "scale": 1.0, "rotation": 0, "easing": "linear" },
+    { "time": 3.0, "dx": 16, "scale": 1.08, "easing": "ease_in_out" },
+    { "time": 4.6, "dy": -18, "alpha": 0.0, "scale": 0.9, "easing": "ease_in" }
+  ],
+  "particles": {
+    "path": "resource:cinematic_subtitles:textures/demo_badge.png",
+    "count": 18,
+    "size": 10,
+    "size_jitter": 0.5,
+    "lifetime": 2600,
+    "speed": 26,
+    "direction": "up",
+    "angle_jitter": 24,
+    "alpha": 0.55,
+    "fade_in": 0.15,
+    "fade_out": 0.35,
+    "spin": 40,
+    "tint": "#FFE082",
+    "additive": true,
+    "front": false,
+    "margin": 24,
+    "loop": true
+  },
+  "glow_effect": {
+    "color": "#FFC107",
+    "radius": 7,
+    "intensity": 1.2,
+    "pulse_period": 1800,
+    "pulse_min": 0.5,
+    "pulse_max": 1.0
+  },
+  "entry_animation": { "preset": "none", "duration": 0 },
+  "exit_animation": { "preset": "none", "duration": 0 }
+}

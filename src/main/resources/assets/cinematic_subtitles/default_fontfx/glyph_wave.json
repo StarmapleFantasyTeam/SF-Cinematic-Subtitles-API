@@ -1,0 +1,8 @@
+{
+  "id": "glyph_wave",
+  "kind": "per_char",
+  "mode": "wave",
+  "wave_amplitude_px": 3.5,
+  "wave_speed": 2.4,
+  "wave_char_phase": 0.9
+}

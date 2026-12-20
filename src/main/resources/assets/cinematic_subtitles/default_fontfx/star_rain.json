@@ -1,0 +1,16 @@
+{
+  "id": "star_rain",
+  "kind": "shooting_star",
+  "extends": "shooting_star",
+  "angle_deg": 90,
+  "distance_px": 180,
+  "duration": 0.7,
+  "trail_px": 110,
+  "trail_segments": 7,
+  "trail_alpha": 0.55,
+  "trail_falloff": 0.5,
+  "tail_fade": 0.45,
+  "glow": 1.6,
+  "glow_pulse": 0.12,
+  "glow_pulse_speed": 1.0
+}

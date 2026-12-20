@@ -1,0 +1,39 @@
+{
+  "_comment": "v0.2.5 粒子 + 自定义发光演示：字幕周围以已注册资源素材为粒子向外辐射，发光按呼吸脉冲",
+  "type": "particle_glow_demo",
+  "font": {
+    "size": 24,
+    "color": "#B3E5FC",
+    "outline_color": "#0D47A1",
+    "outline_width": 1
+  },
+  "layout": {
+    "anchor": "bottom_center",
+    "offset_y": -70
+  },
+  "particles": {
+    "path": "resource:cinematic_subtitles:textures/demo_badge.gif",
+    "count": 30,
+    "size": 6,
+    "size_jitter": 0.6,
+    "lifetime": 3200,
+    "speed": 14,
+    "direction": "outward",
+    "angle_jitter": 18,
+    "alpha": 0.5,
+    "fade_in": 0.1,
+    "fade_out": 0.4,
+    "spin": 90,
+    "tint": "#4FC3F7",
+    "additive": true,
+    "margin": 20
+  },
+  "glow_effect": {
+    "color": "#4FC3F7",
+    "radius": 8,
+    "intensity": 1.4,
+    "pulse_period": 1200,
+    "pulse_min": 0.35,
+    "pulse_max": 1.0
+  }
+}

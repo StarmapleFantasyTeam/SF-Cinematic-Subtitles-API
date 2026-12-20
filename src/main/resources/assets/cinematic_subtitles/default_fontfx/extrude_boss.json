@@ -1,0 +1,12 @@
+{
+  "id": "extrude_boss",
+  "kind": "extrude",
+  "extends": "extrude",
+  "depth": 6,
+  "step_x": 1.2,
+  "step_y": 1.2,
+  "extrude_color": "FF1A0508",
+  "tilt_wave": 2.5,
+  "glow_pulse": 0.35,
+  "glow_pulse_speed": 0.8
+}

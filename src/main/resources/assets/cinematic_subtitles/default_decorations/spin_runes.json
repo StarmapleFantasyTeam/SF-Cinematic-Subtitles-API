@@ -1,0 +1,16 @@
+{
+  "id": "spin_runes",
+  "resource": "textures/demo_badge.png",
+  "source": "resource",
+  "size": { "width": 20, "height": 20, "relative": false },
+  "anchor": "center_left",
+  "offset_x": -18,
+  "offset_y": 0,
+  "alpha": 1.0,
+  "front": true,
+  "motion": {
+    "move": { "amplitude_x": 0, "amplitude_y": 4, "speed_x": 0, "speed_y": 0.7, "wave": "sine" },
+    "rotate": { "amplitude_deg": 360, "speed_deg": 0.15, "wave": "sine" },
+    "scale": { "amplitude": 0, "speed": 0.5, "wave": "sine" }
+  }
+}

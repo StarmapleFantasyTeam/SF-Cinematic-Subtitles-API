@@ -1,0 +1,54 @@
+# Cinematic Subtitles —— {img:...} 行内图片 / GIF 语法示例（v1.0.0 对象块格式）
+#
+# 标记是「零宽」的：不显示为文字、不占打字机进度，只在标记位置插入图片并顶开后续文字。
+# 定位串前缀严格区分两种来源：
+#   file:     只查外部文件（绝对路径，或相对 config/cinematic_subtitles/、其 images/ 子目录、游戏目录）
+#   resource: 只查 MC 资源包（namespace:path，或本 mod 的 textures/ 简写）
+#   不写前缀：AUTO，先找文件、找不到再回落资源包
+# 参数用 | 分隔：w / h / fit / fps / alpha / gap / align / x / y
+# 宽高写法：120(px) | "20%"(屏宽) | 0.25 | "25%h"(屏高) | auto
+# fit：stretch(拉伸) / cover(等比裁剪) / contain(完整显示) / native(原图尺寸)
+#
+# 播放：/subtitles play demo_inline_images.sfst
+
+{
+  style:"dialogue"
+  timeline:[00:00:01 - 00:00:05]
+  text:"最简单的写法：{img:demo_badge.png}直接跟在文字后面"
+}
+
+{
+  style:"dialogue"
+  timeline:[00:00:06 - 00:00:10]
+  text:"资源包定位 {img:resource:cinematic_subtitles:textures/demo_badge.png|w=64|h=36|fit=cover|gap=6} 指定宽高与裁剪"
+}
+
+{
+  style:"system"
+  timeline:[00:00:11 - 00:00:15]
+  text:"GIF 动图 {img:resource:cinematic_subtitles:textures/demo_badge.gif|w=96|h=54|fps=12} 按显示时间逐帧播放"
+}
+
+{
+  style:"narrator"
+  timeline:[00:00:16 - 00:00:20]
+  text:"屏幕比例宽高 {img:resource:cinematic_subtitles:textures/demo_badge.png|w=15%|h=8%h|fit=stretch|alpha=0.85} 与拉伸"
+}
+
+{
+  style:"lyric_cn"
+  timeline:[00:00:21 - 00:00:26]
+  text:"{#5c668e}星辰大海{time}11:45:14{-end}{img:resource:cinematic_subtitles:textures/demo_badge.gif|w=40}\n第二行文字被正确分到下一行"
+}
+
+{
+  style:"system"
+  timeline:[00:00:27 - 00:00:30]
+  text:"{img:resource:cinematic_subtitles:textures/demo_badge.png|w=25%|h=auto|fit=contain}"
+}
+
+{
+  style:"dialogue"
+  timeline:[00:00:31 - 00:00:35]
+  text:"外部文件 {img:file:images/logo.png|w=80} 只查文件，找不到就静默跳过，不会显示标记原文"
+}

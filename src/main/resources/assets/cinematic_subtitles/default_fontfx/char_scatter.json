@@ -1,0 +1,9 @@
+{
+  "id": "char_scatter",
+  "kind": "per_char",
+  "mode": "scatter",
+  "hold": 1.5,
+  "duration": 1.6,
+  "scatter_px": 42,
+  "spin_deg": 120
+}

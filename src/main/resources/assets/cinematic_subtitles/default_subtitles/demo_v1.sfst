@@ -1,0 +1,35 @@
+# Cinematic Subtitles —— v1.0.0 全新 .sfst 对象块格式演示
+# 每个条目是一个 { ... } 对象，字段顺序随意、大小写不敏感：
+#   style:"样式注册id"        —— 字形样式（字色/字号/排版/描边/装饰）
+#   timeline:[开始 - 结束]     —— 结束可省略，写 [00:00:02] 或 [00:00:02 - ?] 均可
+#   text:"内容"               —— 保留全部参数转义，\n 手动换行
+#   animation:"动画注册id"     —— 可选：独立动画方案（出场/入场/常驻）
+# 字段之间的换行、空行、# 注释都会被忽略。
+# 播放：/subtitles play demo_v1.sfst
+
+{
+  style:"dialogue"
+  timeline:[00:00:01 - 00:00:05]
+  text:"{time}你好，世界{-end}：这是 v1.0.0 的新对象块格式"
+  animation:"neon_intro"
+}
+
+{
+  animation:"typewriter_reveal"
+  text:"字段顺序随意：animation 可以写在 style 前面\n这是第二行（\n 手动换行）"
+  timeline:[00:00:05.5 - 00:00:10]
+  style:"narrator"
+}
+
+{
+  style:"lyric_cn"
+  timeline:[00:00:11 - 00:00:15]
+  text:"{#5c668e}星辰大海{time}11:45:14{-end}\n演出继续"
+}
+
+# 省略 animation 时沿用样式自带动画；省略结束时间由下一条开始时间自动补齐
+{
+  style:"system"
+  timeline:[00:00:16 -]
+  text:"纯字形样式，不引用独立动画方案"
+}

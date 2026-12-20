@@ -1,0 +1,11 @@
+{
+  "id": "bloom_intense",
+  "kind": "bloom",
+  "extends": "bloom_pulse",
+  "mode": "shader",
+  "strength": 1.6,
+  "radius": 12,
+  "pulse": 0.35,
+  "pulse_speed": 0.5,
+  "chroma": 0.8
+}

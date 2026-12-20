@@ -1,0 +1,30 @@
+{
+  "type": "narrator",
+  "font": {
+    "source": "game_native",
+    "size": 18,
+    "color": "#F2E9D8",
+    "outline_color": "#2A1E10",
+    "outline_width": 1,
+    "glow": false
+  },
+  "layout": {
+    "mode": "horizontal",
+    "anchor": "top_center",
+    "offset_x": 0,
+    "offset_y": 48,
+    "line_spacing": 10,
+    "char_spacing": 1
+  },
+  "entry_animation": {
+    "preset": "fade_up",
+    "duration": 700,
+    "params": {
+      "distance": 14
+    }
+  },
+  "exit_animation": {
+    "preset": "fade_out",
+    "duration": 600
+  }
+}

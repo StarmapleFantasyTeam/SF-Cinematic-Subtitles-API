@@ -1,0 +1,22 @@
+# Gradle / ForgeGradle 构建产物
+build/
+.gradle/
+out/
+*.class
+
+# 自检编译输出
+verify/out*/
+
+# 反编译临时目录
+original_decompiled/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+eclipse/
+.run/
+
+# 系统
+.DS_Store
+Thumbs.db

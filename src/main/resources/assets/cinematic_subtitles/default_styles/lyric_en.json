@@ -1,0 +1,28 @@
+{
+  "type": "lyric_en",
+  "font": {
+    "source": "game_native",
+    "size": 18,
+    "color": "#DDE6FF",
+    "outline_color": "#101828",
+    "outline_width": 1,
+    "glow": false
+  },
+  "layout": {
+    "mode": "horizontal",
+    "anchor": "bottom_center",
+    "offset_x": 0,
+    "offset_y": -56,
+    "line_spacing": 10,
+    "char_spacing": 0
+  },
+  "entry_animation": {
+    "preset": "fade_in",
+    "duration": 600
+  },
+  "exit_animation": {
+    "preset": "fade_out",
+    "duration": 600
+  },
+  "language": "en_us"
+}

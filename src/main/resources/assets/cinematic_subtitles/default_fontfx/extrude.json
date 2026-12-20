@@ -1,0 +1,11 @@
+{
+  "id": "extrude",
+  "kind": "extrude",
+  "depth": 3,
+  "step_x": 1.0,
+  "step_y": 1.0,
+  "extrude_color": "FF14080C",
+  "tilt_wave": 0.0,
+  "glow_pulse": 0.15,
+  "glow_pulse_speed": 1.2
+}

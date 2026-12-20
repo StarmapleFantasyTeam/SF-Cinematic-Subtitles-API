@@ -1,0 +1,35 @@
+{
+  "_comment": "v0.2.7 描边渐变发光演示：glow 从旧版「8 方向重影」改为多层同心描边环，内亮外淡，形成柔和渐变光带。glow_radius 越大层数越多（2~6 层），总采样点受预算约束。",
+  "type": "glow_gradient_demo",
+  "font": {
+    "size": 26,
+    "color": "#FFF3E0",
+    "outline_color": "#4E342E",
+    "outline_width": 1,
+    "glow": true,
+    "glow_color": "#FFB300",
+    "glow_radius": 7
+  },
+  "layout": {
+    "anchor": "center",
+    "offset_y": 0
+  },
+  "entry_animation": {
+    "preset": "fade_in",
+    "duration": 400
+  },
+  "exit_animation": {
+    "preset": "fade_out",
+    "duration": 500
+  },
+  "glow_effect": {
+    "_comment": "在 font.glow 之上再覆盖一套呼吸脉冲发光；intensity>1 会真正提亮渐变环。",
+    "color": "#FFC107",
+    "radius": 9,
+    "intensity": 1.5,
+    "pulse_period": 1600,
+    "pulse_min": 0.4,
+    "pulse_max": 1.0
+  },
+  "_hidden_old_glow": "如需切回旧版『单半径 8 方向等亮重影』做对比/回归测试，可在 font 或 glow_effect 里加 \"old_glow\": true（或 \"glow_mode\": \"old\"）。这是隐藏开关，不写进正式样式模板。"
+}

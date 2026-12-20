@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="cinematic_subtitles"
+version="1.1.2"
+displayName="Cinematic Subtitles API"
+authors="ETBW_Team"
+description="电影级字幕 API —— 按时间轴逐句渲染字幕，支持 lrc/srt/json/sfst、一个文件混用多套样式整合为 CG、每行自定义字体样式与布局、行内着色与原版 mc 格式化、手动换行、任意正文行内图片与 GIF 动图、credits 图片占位、抖动/闪烁/炫光常驻动画、多字幕类型并发覆盖、三级字体兜底，全系列作品通用。"
+
+[[dependencies.cinematic_subtitles]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.3,48)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.cinematic_subtitles]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

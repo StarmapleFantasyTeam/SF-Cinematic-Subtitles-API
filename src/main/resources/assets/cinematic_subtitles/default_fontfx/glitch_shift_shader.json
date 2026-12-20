@@ -1,0 +1,16 @@
+{
+  "id": "glitch_shift_shader",
+  "kind": "glitch_shift",
+  "extends": "glitch_shift",
+  "mode": "shader",
+  "period": 2.0,
+  "burst": 0.35,
+  "chroma": 2.0,
+  "tear_px": 16,
+  "tear_count": 4,
+  "tear_window": 0.08,
+  "jitter": 1.0,
+  "flicker": 0.2,
+  "glow": 1.4,
+  "chroma_alpha": 0.65
+}

@@ -1,0 +1,19 @@
+{
+  "id": "demo_bilingual",
+  "type": "lyric_en",
+  "tracks": {
+    "zh_cn": [
+      { "t": 0.0, "start": 0.0, "end": 3.5, "text": "曙光重现 在这破碎大地边缘" },
+      { "t": 4.0, "start": 4.0, "end": 7.5, "text": "黑云压城 心跳却像战鼓一次次敲动" },
+      { "t": 8.0, "start": 8.0, "end": 11.5, "text": "暗影退去 光终于落在你肩" }
+    ],
+    "en_us": [
+      { "t": 0.0, "start": 0.0, "end": 3.5, "text": "Dawn breaks again on this broken land" },
+      { "t": 4.0, "start": 4.0, "end": 7.5, "text": "Dark clouds press down, heart beats like a drum" },
+      { "t": 8.0, "start": 8.0, "end": 11.5, "text": "Shadows recede, light falls on your shoulder" }
+    ]
+  },
+  "per_line_override": [
+    { "index": 2, "type": "narrator" }
+  ]
+}

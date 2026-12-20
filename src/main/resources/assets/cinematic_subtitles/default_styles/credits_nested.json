@@ -1,0 +1,82 @@
+{
+  "_comment": "v0.2.5 嵌套子标题 credits 演示：sections 树，纯文本节 / 纯图片节 / 图文混排节混合，每层子标题可独立指定样式",
+  "type": "credits_nested",
+  "credits": {
+    "scroll_speed": 45,
+    "line_spacing": 10,
+    "group_spacing": 36,
+    "particles": {
+      "path": "resource:cinematic_subtitles:textures/demo_badge.png",
+      "count": 14,
+      "size": 12,
+      "lifetime": 4000,
+      "speed": 10,
+      "direction": "up",
+      "alpha": 0.35,
+      "spin": 20,
+      "tint": "#FFE082",
+      "margin": 60
+    },
+    "title_style": {
+      "type": "credits_title",
+      "font": { "size": 30, "color": "#FFD54F", "glow": true, "glow_color": "#FFB300", "glow_radius": 6, "outline_color": "#3E2723", "outline_width": 2 },
+      "layout": { "anchor": "center" }
+    },
+    "body_style": {
+      "type": "credits_body",
+      "font": { "size": 20, "color": "#E0E0E0", "outline_color": "#000000", "outline_width": 1 },
+      "layout": { "anchor": "center", "line_spacing": 8 }
+    },
+    "sections": [
+      {
+        "title": "出 品",
+        "items": [
+          "星辰大海制作委员会",
+          { "image": { "path": "resource:cinematic_subtitles:textures/demo_badge.png", "width": "16%", "fit": "contain", "spacing_above": 6, "spacing_below": 12 } }
+        ]
+      },
+      {
+        "title": "主创团队",
+        "items": [
+          "导演 · 林深",
+          "编剧 · 顾星辞",
+          {
+            "section": {
+              "title": "配音组",
+              "style_override": {
+                "font": { "size": 18, "color": "#A5D6A7", "outline_color": "#1B5E20", "outline_width": 1 },
+                "layout": { "anchor": "center", "line_spacing": 6 }
+              },
+              "items": [
+                "主角 · 苏离",
+                "配角 · 白澈",
+                {
+                  "section": {
+                    "title": "群演",
+                    "items": [ "路人甲", "路人乙", "路人丙" ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "音乐",
+        "items": [ "主题曲 · 《星海之约》" ]
+      },
+      {
+        "comment": "纯图片节：不放文字，只放一张 GIF",
+        "items": [
+          { "image": { "path": "resource:cinematic_subtitles:textures/demo_badge.gif", "width": "22%", "fit": "contain" } }
+        ]
+      },
+      {
+        "comment": "图文混排节",
+        "items": [
+          { "image": { "path": "resource:cinematic_subtitles:textures/demo_badge.png", "width": "10%" }, "text": "感谢每一位玩家" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  style:"dialogue"
+  timeline:[00:00:00.500 - 00:00:04.000]
+  text:"{lang:cinematic_subtitles.demo.greeting}"
+}
+
+{
+  style:"narrator"
+  timeline:[00:00:04.500 - 00:00:08.500]
+  text:"{#FFE082}{lang:cinematic_subtitles.demo.line1}{-end}\n{lang:cinematic_subtitles.demo.line2}"
+}
+
+{
+  style:"dialogue"
+  timeline:[00:00:09.000 - 00:00:13.000]
+  text:"翻译文本里也能带标记：{lang:cinematic_subtitles.demo.line3}，还有 {{字面花括号}} 与 §c原版颜色§r"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "demo_inline_colors",
+  "type": "dialogue",
+  "tracks": {
+    "default": [
+      { "start": 0.0, "end": 4.0, "text": "{#5c668e}星辰大海{time}11:45:14{-end}你好世界" },
+      { "start": 4.5, "end": 8.5, "text": "发言者：{name}林夜{-end}  任务将在 {time}12:00{-end} 开始" },
+      { "start": 9.0, "end": 13.0, "text": "直接写十进制：{16777215}纯白{-end}，十六进制：{0xFFD700}金色{-end}，简写：{#F0F}品红{-end}" },
+      { "start": 13.5, "end": 17.5, "text": "转义花括号：{{这不是标记}}，未知标签：{unknown}文字保持原色" },
+      { "start": 18.0, "end": 22.0, "text": "{highlight}第一行\n第二行仍是高亮色{-end}\n第三行回到基础色" }
+    ]
+  }
+}

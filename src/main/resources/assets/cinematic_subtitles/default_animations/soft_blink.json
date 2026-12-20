@@ -1,0 +1,6 @@
+{
+  "id": "soft_blink",
+  "entry": { "preset": "fade_up", "duration": 600, "params": { "distance": 18.0 } },
+  "exit":  { "preset": "fade_out", "duration": 500 },
+  "idle":  { "preset": "blink", "period": 1400, "min_alpha": 0.45 }
+}

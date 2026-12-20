@@ -1,0 +1,6 @@
+{
+  "id": "pop_shake",
+  "entry": { "preset": "scale_pop", "duration": 450 },
+  "exit":  { "preset": "fade_out", "duration": 350 },
+  "idle":  { "preset": "shake", "amplitude_x": 2.0, "amplitude_y": 1.0, "speed": 6.0 }
+}

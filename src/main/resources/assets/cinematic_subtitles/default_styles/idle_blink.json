@@ -1,0 +1,21 @@
+{
+  "type": "idle_blink",
+  "font": {
+    "source": "game_native",
+    "size": 22,
+    "color": "#FFE082",
+    "outline_color": "#3E2723",
+    "outline_width": 1
+  },
+  "layout": {
+    "mode": "horizontal",
+    "anchor": "center"
+  },
+  "idle_animation": {
+    "preset": "blink",
+    "params": {
+      "period": 1000,
+      "min_alpha": 0.3
+    }
+  }
+}

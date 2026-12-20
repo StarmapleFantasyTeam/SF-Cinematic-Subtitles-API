@@ -1,0 +1,44 @@
+# Cinematic Subtitles —— .sfst 对象块格式示例（v1.0.0）
+# 每个条目是一个 { ... } 对象块，字段顺序随意、大小写不敏感：
+#   style / timeline / text / animation（可选）
+# 键与值之间可用 : / > / = 三种分隔符任意一种（本例故意混用以示范），两侧空格可忽略。
+# timeline 兼容 HH:MM:SS,mmm / MM:SS.xx / [MM:SS.xx] / 纯秒数，结束可省略，
+#   起止之间用 - / ~ / --> / 半角逗号 , 均可。
+# text 里可用 \n 手动换行，也支持 {#色值}...{-end} 行内着色。
+# 播放：/subtitles play demo_styles.sfst
+
+{
+  style:"dialogue"
+  timeline:[00:00:01 - 00:00:04]
+  text:"你好，世界"
+}
+
+{
+  style>"lyric_cn"
+  timeline>[00:00:05.500 ~ 00:00:09]
+  text>"{#5c668e}星辰大海{time}11:45:14{-end}\n你好世界"
+}
+
+{
+  style="narrator"
+  timeline=[00:00:10 - 00:00:14]
+  text="第一行\n第二行\n第三行"
+}
+
+{
+  style:"lyric_en"
+  timeline:[00:00:16 --> 00:00:21]
+  text:"Never gonna give you up\nNever gonna let you down"
+}
+
+{
+  style:"system"
+  timeline:[15 - 18]
+  text:"纯秒数写法：这一句从 15 秒到 18 秒"
+}
+
+{
+  style:"dialogue"
+  timeline:[01:23.45 , 01:27.00]
+  text:"LRC 风格的时间轴也能识别"
+}

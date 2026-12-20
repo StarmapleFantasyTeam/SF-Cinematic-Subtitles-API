@@ -1,0 +1,10 @@
+{
+  "id": "bloom_pulse",
+  "kind": "bloom",
+  "mode": "shader",
+  "strength": 0.9,
+  "radius": 7,
+  "pulse": 0.25,
+  "pulse_speed": 0.8,
+  "chroma": 0.0
+}

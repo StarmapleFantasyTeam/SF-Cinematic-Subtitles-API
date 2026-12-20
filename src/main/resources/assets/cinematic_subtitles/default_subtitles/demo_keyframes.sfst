@@ -1,0 +1,27 @@
+# Cinematic Subtitles —— v0.2.5 关键帧 / 粒子 / 发光演示（v1.0.0 对象块格式）
+#
+# .sfst 每句可用 style 指定样式；本例选用的 keyframe_demo / particle_glow_demo
+# 两个 type 各自带有：
+#   · keyframes  —— 时间轴上的 移动/缩放/旋转/渐变 关键帧（时间基准 = 该句出现的时刻）
+#   · particles  —— 字幕周围以已注册资源素材为粒子持续飘散
+#   · glow_effect —— 自定义发光（颜色/半径/强度/呼吸脉冲）
+#
+# 播放：/subtitles play demo_keyframes.sfst
+
+{
+  style:"keyframe_demo"
+  timeline:[00:00:00 - 00:00:05]
+  text:"{#FFE082}关键帧{-end}：上浮 · 放大 · 回正 · 再淡出"
+}
+
+{
+  style:"particle_glow_demo"
+  timeline:[00:00:05 - 00:00:10]
+  text:"粒子环绕 + 自定义发光脉冲"
+}
+
+{
+  style:"keyframe_demo"
+  timeline:[00:00:10 - 00:00:15]
+  text:"行内图片也有关键帧：{img:resource:cinematic_subtitles:textures/demo_badge.gif|w=72|h=40|kf=0@0,18,0.4,-20,0;0.6@0,0,1,0,1;2.5@10,0,1.15,8,1}"
+}

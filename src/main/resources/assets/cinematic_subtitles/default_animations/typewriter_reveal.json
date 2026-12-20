@@ -1,0 +1,6 @@
+{
+  "id": "typewriter_reveal",
+  "entry": { "preset": "typewriter", "duration": 1200 },
+  "exit":  { "preset": "particle_dissolve", "duration": 600 },
+  "idle":  { "preset": "none" }
+}

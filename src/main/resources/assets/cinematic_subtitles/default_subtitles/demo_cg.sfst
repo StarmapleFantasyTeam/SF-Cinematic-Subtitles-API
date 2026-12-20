@@ -1,0 +1,51 @@
+# Cinematic Subtitles —— 一段完整 CG 示例
+#
+# .sfst 对象块格式：一个文件就是一段 CG，所有条目共用同一条时间轴、同一个字幕实例，
+# 但每一句可以在 style 字段指定不同的字幕样式（字体 / 颜色 / 锚点 / 横竖排 / 动画）。
+# v0.2.4 起不同样式的「布局」也各自生效：顶部旁白、底部对白、竖排歌词、居中标题
+# 会按各自的锚点与排列模式定位，互不干扰，整合进同一个演出。
+# v1.0.0 起动画可用 animation 字段引用独立动画方案（出场/入场/常驻）。
+#
+# 播放：/subtitles play demo_cg.sfst
+
+{
+  style:"narrator"
+  timeline:[00:00:00.500 - 00:00:03.500]
+  text:"{mc:§l}第一章{-end}\n星海启程"
+}
+
+{
+  style:"system"
+  timeline:[00:00:04 - 00:00:07]
+  text:"坐标 {img:resource:cinematic_subtitles:textures/demo_badge.png|w=48|h=27|fit=cover} 已锁定"
+}
+
+{
+  style:"dialogue"
+  timeline:[00:00:08 - 00:00:12]
+  text:"{img:resource:cinematic_subtitles:textures/demo_badge.gif|w=96|h=54|fit=contain|fps=10}看，{time}那颗星{-end}在动"
+}
+
+{
+  style:"lyric_cn"
+  timeline:[00:00:13 - 00:00:18]
+  text:"{#5c668e}星辰大海{time}11:45:14{-end}\n你好世界"
+}
+
+{
+  style:"narrator"
+  timeline:[00:00:19 - 00:00:22]
+  text:"{mc:§c}警告{-end}：能量读数异常"
+}
+
+{
+  style:"dialogue"
+  timeline:[00:00:23 - 00:00:27]
+  text:"{img:file:images/logo.png|w=15%|fit=contain}如果 config/cinematic_subtitles/images/ 下放了 logo.png，这里就会显示"
+}
+
+{
+  style:"system"
+  timeline:[00:00:28 - 00:00:31]
+  text:"{img:resource:cinematic_subtitles:textures/demo_badge.gif|w=20%|h=auto|fit=cover}"
+}

@@ -1,0 +1,133 @@
+{
+  "type": "credits",
+  "title_style": {
+    "font": {
+      "source": "game_native",
+      "size": 28,
+      "color": "#FFD54F",
+      "glow": true,
+      "glow_color": "#FFB300",
+      "glow_radius": 6,
+      "outline_color": "#3E2723",
+      "outline_width": 2
+    },
+    "layout": {
+      "mode": "horizontal",
+      "anchor": "center",
+      "line_spacing": 20,
+      "char_spacing": 2
+    },
+    "entry_animation": {
+      "preset": "fade_in",
+      "duration": 600
+    },
+    "exit_animation": {
+      "preset": "fade_out",
+      "duration": 600
+    }
+  },
+  "body_style": {
+    "font": {
+      "source": "game_native",
+      "size": 18,
+      "color": "#E0E0E0",
+      "outline_color": "#000000",
+      "outline_width": 1,
+      "glow": false
+    },
+    "layout": {
+      "mode": "horizontal",
+      "anchor": "center",
+      "line_spacing": 10,
+      "char_spacing": 0
+    },
+    "entry_animation": {
+      "preset": "fade_up",
+      "duration": 500,
+      "params": {
+        "distance": 10
+      }
+    },
+    "exit_animation": {
+      "preset": "fade_out",
+      "duration": 500
+    },
+    "idle_animation": {
+      "preset": "none",
+      "params": {
+        "amplitude_x": 2,
+        "amplitude_y": 1,
+        "speed": 6,
+        "period": 1200,
+        "min_alpha": 0.25,
+        "band_width": 3,
+        "color": "#FFFFFF",
+        "gap": 8,
+        "speed_tick": 0.25
+      }
+    }
+  },
+  "scroll_speed": 40,
+  "line_spacing": 14,
+  "group_spacing": 40,
+  "padding_top": 0,
+  "padding_bottom": 0,
+  "background": {
+    "image": "",
+    "fit": "cover"
+  },
+  "overlay_images": [],
+  "end_behavior": "stop",
+  "groups": [
+    {
+      "title": "总策划",
+      "members": ["星辰之枫"]
+    },
+    {
+      "title": "视觉设计",
+      "members": [
+        {
+          "text": "概念设定图",
+          "image": {
+            "path": "textures/demo_badge.png",
+            "width": "25%",
+            "fit": "contain",
+            "align": "center",
+            "spacing_below": 24
+          }
+        },
+        {
+          "text": "动态标识（GIF 动图）",
+          "image": {
+            "path": "textures/demo_badge.gif",
+            "width": "20%",
+            "height": "12%h",
+            "fit": "cover",
+            "align": "center",
+            "spacing_above": 8,
+            "spacing_below": 24
+          }
+        }
+      ]
+    },
+    {
+      "title": "核心开发",
+      "members": ["FireFly", "初凉"]
+    },
+    {
+      "title": "音乐与音频",
+      "members": ["汐寻", "焰尾逻各斯"]
+    },
+    {
+      "title": "赞助者",
+      "members": ["FINDERFEED"],
+      "body_style_override": {
+        "font": {
+          "source": "game_native",
+          "size": 18,
+          "color": "#FFD54F"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "demo_lang",
+  "type": "dialogue",
+  "tracks": {
+    "default": [
+      { "start": 0.0, "end": 3.5, "lang": "cinematic_subtitles.demo.greeting" },
+      { "start": 4.0, "end": 7.5, "lang_key": "cinematic_subtitles.demo.line1" },
+      { "start": 8.0, "end": 11.5, "text": { "lang": "cinematic_subtitles.demo.line2" } },
+      { "start": 12.0, "end": 15.5, "text": "cinematic_subtitles.demo.line3", "translatable": true },
+      { "start": 16.0, "end": 19.5, "text": "{lang:cinematic_subtitles.demo.greeting} / 直接写标签也可以" }
+    ],
+    "lang_only": [
+      "cinematic_subtitles.demo.line1",
+      "cinematic_subtitles.demo.line2",
+      "cinematic_subtitles.demo.line3"
+    ]
+  }
+}

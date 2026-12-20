@@ -1,0 +1,23 @@
+{
+  "type": "idle_shimmer",
+  "font": {
+    "source": "game_native",
+    "size": 24,
+    "color": "#9AA8C7",
+    "outline_color": "#1A1F2E",
+    "outline_width": 1
+  },
+  "layout": {
+    "mode": "horizontal",
+    "anchor": "center"
+  },
+  "idle_animation": {
+    "preset": "shimmer",
+    "params": {
+      "band_width": 3,
+      "color": "#FFFFFF",
+      "gap": 8,
+      "speed_tick": 0.25
+    }
+  }
+}

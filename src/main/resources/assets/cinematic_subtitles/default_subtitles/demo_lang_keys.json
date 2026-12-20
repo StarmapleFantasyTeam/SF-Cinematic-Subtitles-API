@@ -1,0 +1,9 @@
+{
+  "id": "demo_lang_keys",
+  "type": "narrator",
+  "lang": [
+    "cinematic_subtitles.demo.line1",
+    "cinematic_subtitles.demo.line2",
+    "cinematic_subtitles.demo.line3"
+  ]
+}

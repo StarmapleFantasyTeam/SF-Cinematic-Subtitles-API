@@ -1,0 +1,17 @@
+{
+  style:"narrator"
+  timeline:[00:00:00.500 - 00:00:03.500]
+  text:"[SFST] 星海启程 · 第一章"
+}
+
+{
+  style:"dialogue"
+  timeline:[00:00:04.000 - 00:00:07.500]
+  text:"[SFST] {#FFE082}看，那颗星在动。{-end}"
+}
+
+{
+  style:"lyric_cn"
+  timeline:[00:00:08.000 - 00:00:12.000]
+  text:"[SFST] 愿群星指引\n你的方向"
+}

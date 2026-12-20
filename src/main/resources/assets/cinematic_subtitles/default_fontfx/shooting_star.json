@@ -1,0 +1,15 @@
+{
+  "id": "shooting_star",
+  "kind": "shooting_star",
+  "angle_deg": -35,
+  "distance_px": 160,
+  "duration": 0.6,
+  "trail_px": 90,
+  "trail_segments": 6,
+  "trail_alpha": 0.6,
+  "trail_falloff": 0.55,
+  "tail_fade": 0.4,
+  "glow": 1.8,
+  "glow_pulse": 0.15,
+  "glow_pulse_speed": 0.8
+}

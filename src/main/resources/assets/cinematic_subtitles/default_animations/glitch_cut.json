@@ -1,0 +1,6 @@
+{
+  "id": "glitch_cut",
+  "entry": { "preset": "glitch", "duration": 500, "params": { "amplitude": 5.0 } },
+  "exit":  { "preset": "particle_dissolve", "duration": 500 },
+  "idle":  { "preset": "none" }
+}

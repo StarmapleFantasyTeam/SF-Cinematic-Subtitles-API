@@ -1,0 +1,23 @@
+{
+  "type": "idle_shake",
+  "font": {
+    "source": "game_native",
+    "size": 22,
+    "color": "#FFFFFF",
+    "glow": true,
+    "glow_color": "#FF5555",
+    "glow_radius": 4
+  },
+  "layout": {
+    "mode": "horizontal",
+    "anchor": "center"
+  },
+  "idle_animation": {
+    "preset": "shake",
+    "params": {
+      "amplitude_x": 3,
+      "amplitude_y": 2,
+      "speed": 6
+    }
+  }
+}

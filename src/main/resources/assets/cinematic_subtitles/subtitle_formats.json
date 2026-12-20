@@ -1,0 +1,7 @@
+{
+  "_info": "资源包覆盖示例：在自己的资源包里放同名文件即可覆盖每条已注册字幕的首选格式。preferred 写具体字幕 id，groups 写分组名（作用于该分组全部字幕），default_format 写全局默认。此内置文件只演示写法，值保持与分组默认一致。",
+  "preferred": {
+    "demo_pack/intro": "srt"
+  },
+  "groups": {}
+}

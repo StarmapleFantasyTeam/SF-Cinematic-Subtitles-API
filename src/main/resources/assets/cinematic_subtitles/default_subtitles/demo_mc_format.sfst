@@ -1,0 +1,26 @@
+# .sfst 对象块格式示例：{mc:...} 兼容原版预设颜色与 § 字体样式、裸 §、行内着色、\n 手动换行、常驻动画
+# 每行 style 对应 default_styles/ 里的 idle_shake / idle_blink / idle_shimmer 样式
+
+{
+  style:"idle_shake"
+  timeline:[00:00:01 - 00:00:06]
+  text:"§c原版红色 §l粗体§r {mc:gold}金色标签{-end} 还原基础色"
+}
+
+{
+  style:"idle_shimmer"
+  timeline:[00:00:06 - 00:00:12]
+  text:"{#5c668e}星辰大海\n{mc:§l}这句带炫光{-end}你好世界"
+}
+
+{
+  style:"idle_blink"
+  timeline:[00:00:12 - 00:00:18]
+  text:"{mc:dark_red}闪烁提示{-end} 支持 §x§F§F§5§5§A§A 自定义 RGB"
+}
+
+{
+  style:"idle_shimmer"
+  timeline:[00:00:18 - 00:00:24]
+  text:"{mc:#5c668e}标签色值§n下划线§r {mc:italic}斜体{-end} §k混淆字§r 结束"
+}

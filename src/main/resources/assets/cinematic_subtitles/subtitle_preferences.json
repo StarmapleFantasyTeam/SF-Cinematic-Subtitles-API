@@ -1,0 +1,4 @@
+{
+  "_info": "玩家可编辑：在 preferred 里写 \"字幕id\": \"格式\" 覆盖该字幕的首选格式，例如 \"demo_pack/intro\": \"sfst\"。也可用 /subtitles prefer <id> <format>。不写 default_format 时沿用分组 root.json / 模组代码 / 内置 srt。",
+  "preferred": {}
+}
