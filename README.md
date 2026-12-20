@@ -4,6 +4,8 @@
 原模组：Forge `1.20.1` / `forge 47.x`、Java 17（class major 61）、MIT 许可、modId `cinematic_subtitles`、作者 ETBW_Team。
 本工程版本号统一为 **1.1.2**（`mods.toml` 与 `build.gradle`），便于和原版区分。
 
+> 📚 **第三方开发者请看 [examples/](examples/README.md)**：13 个功能模块各有独立的 Java 示例代码 + 描述文档，已通过 javac 编译验证。
+
 > 本 README「三～十一」的功能详解记录到 0.2.4；v0.2.6 见第十四节，v0.2.7 见第十五节，v1.0.0 见第十六节，v1.0.1 见第十七节，v1.0.2 见第十八节，v1.0.3 见第十九节，v1.0.4 见第二十节，各版本的**中英双语更新日志**见 [CHANGELOG.md](CHANGELOG.md) 与 [changelogs/](changelogs/)。
 
 0.2.1–0.2.4 的九项更新：
