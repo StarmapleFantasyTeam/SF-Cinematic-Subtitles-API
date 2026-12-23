@@ -561,12 +561,15 @@ public final class StyleConfigLoader {
             }
          }
       }
+      // v1.2.0：裁剪边界渐显时长，顶层 clip_fade 为简写，clip.fade / clip.fade_seconds 优先
+      credits.setClipFade(doubleOf(o, "clip_fade", credits.getClipFade()));
       JsonObject clip = object(o, "clip");
       if (clip != null) {
          credits.setClipX(integer(clip, "x", credits.getClipX()));
          credits.setClipY(integer(clip, "y", credits.getClipY()));
          credits.setClipW(integer(clip, "w", credits.getClipW()));
          credits.setClipH(integer(clip, "h", credits.getClipH()));
+         credits.setClipFade(doubleOf(clip, "fade", doubleOf(clip, "fade_seconds", credits.getClipFade())));
       }
       JsonObject background = object(o, "background");
       if (background != null) {

@@ -7,7 +7,7 @@ plugins {
 
 // 基于 cinematic_subtitles 0.2.0 反编译源码重建的工程
 // 新增：色值换算 / 行内着色 / .sfst 自定义格式 / \n 手动换行 / {mc:}与§ / 常驻动画 / {img:}行内图片 / 多样式 CG
-version = '1.1.2'
+version = '1.2.0'
 group = 'sfmod.cinematic_subtitles'
 
 base {

@@ -227,6 +227,9 @@ public final class ConfigExporter {
          clip.addProperty("y", c.getClipY());
          clip.addProperty("w", c.getClipW());
          clip.addProperty("h", c.getClipH());
+         if (c.getClipFade() > 0.0) {
+            clip.addProperty("fade", c.getClipFade());
+         }
          credits.add("clip", clip);
       }
       o.add("credits", credits);

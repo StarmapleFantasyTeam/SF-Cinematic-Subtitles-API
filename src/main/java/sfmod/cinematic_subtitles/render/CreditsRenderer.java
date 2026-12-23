@@ -61,9 +61,9 @@ public final class CreditsRenderer {
          // v1.0.4：内容截断范围（clip）——内容流 / 浮层 / 粒子裁剪在框内，背景图画满屏不受影响；
          // 为"边框内裁剪、框外纯背景图渲染"的演出形态做准备。
          boolean clipEnabled = credits.isClipEnabled();
+         int cx1 = credits.getClipX() >= 0 ? credits.getClipX() : screenWidth + credits.getClipX();
+         int cy1 = credits.getClipY() >= 0 ? credits.getClipY() : screenHeight + credits.getClipY();
          if (clipEnabled) {
-            int cx1 = credits.getClipX() >= 0 ? credits.getClipX() : screenWidth + credits.getClipX();
-            int cy1 = credits.getClipY() >= 0 ? credits.getClipY() : screenHeight + credits.getClipY();
             graphics.enableScissor(Math.max(0, cx1), Math.max(0, cy1),
                Math.min(screenWidth, cx1 + credits.getClipW()), Math.min(screenHeight, cy1 + credits.getClipH()));
          }
@@ -103,13 +103,23 @@ public final class CreditsRenderer {
             float contentRight = (float)(screenWidth + credits.getPaddingTop() * scale) - scroll;
 
             boolean vertical = credits.isVertical();
+            // v1.2.0：裁剪区域边界渐显/渐隐（沿滚动轴：横排为 y，竖排为 x）
+            double clipFadeSeconds = clipEnabled ? credits.getClipFade() : 0.0;
+            float clipAxisStart = vertical ? cx1 : cy1;
+            float clipAxisSize = vertical ? credits.getClipW() : credits.getClipH();
+            float cullMargin = clipFadeSeconds > 0.0
+               ? Math.max(40.0F, effectiveSpeed * (float)clipFadeSeconds + 64.0F)
+               : 40.0F;
+            float cullMin = clipEnabled ? clipAxisStart - cullMargin : -40.0F;
+            float cullMax = clipEnabled ? clipAxisStart + clipAxisSize + cullMargin
+               : (float)(vertical ? screenWidth : screenHeight) + 40.0F;
             for (CreditsRenderer.Element element : elements) {
                // v1.1.0：横排沿 y 从下往上滚；竖排沿 x 从右往左滚（内容流偏移映射到对应轴）
                float flowOffset = element.item.y;
                float pos = (vertical ? contentRight : contentTop) + flowOffset;
                float extent = element.item.height;
                int viewport = vertical ? screenWidth : screenHeight;
-               if (!(pos > (float)(viewport + 40)) && !(pos + extent < -40.0F)) {
+               if (pos + extent >= cullMin && pos <= cullMax) {
                   float age = ((float)viewport - pos) / Math.max(1.0F, effectiveSpeed);
                   RenderParams params = new RenderParams();
                   SubtitleStyleConfig style = element.style;
@@ -137,6 +147,12 @@ public final class CreditsRenderer {
                   float kscale = kf == null ? 1.0F : Math.max(0.0F, kf.scale);
                   float krot = kf == null ? 0.0F : kf.rotationDeg;
                   alpha *= kf == null ? 1.0F : kf.alpha;
+
+                  // v1.2.0：裁剪边界渐变（提前 D 秒起渐变、边界处 0.5、再过 D 秒归零/满值）
+                  if (clipFadeSeconds > 0.0) {
+                     alpha *= CreditsClipFade.factor(pos + extent / 2.0F, clipAxisStart,
+                        clipAxisSize, effectiveSpeed, clipFadeSeconds);
+                  }
 
                   if (vertical) {
                      drawVerticalElement(graphics, element, pos, screenWidth, screenHeight, alpha,

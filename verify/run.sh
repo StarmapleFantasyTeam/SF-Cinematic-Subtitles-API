@@ -376,3 +376,24 @@ javac -encoding UTF-8 -cp "$GSON:$SLF4J" -d "$OUT17" \
   "${PURE[@]}" \
   "$HERE/V112SelfTest.java"
 java -Djava.awt.headless=true -cp "$OUT17:$GSON:$SLF4J:$ROOT/src/main/resources" V112SelfTest
+
+# ============ 18/18 V1.2.0 Credits 裁剪边界渐显/渐隐 ============
+echo "--- 18/18 V1.2.0 自检（Credits 裁剪边界渐显 / 渐隐）---"
+OUT18="$HERE/out18"
+rm -rf "$OUT18" && mkdir -p "$OUT18"
+javac -encoding UTF-8 -cp "$GSON:$SLF4J" -d "$OUT18" \
+  "$HERE/stubs2/net/minecraftforge/fml/loading/FMLPaths.java" \
+  "${PURE[@]}" \
+  "$J/config/StyleConfigLoader.java" \
+  "$J/config/AnimationPresetLoader.java" \
+  "$J/config/DecorationLoader.java" \
+  "$J/fontfx/FontFxLoader.java" \
+  "$J/config/ConfigExporter.java" \
+  "$J/subtitle/SubtitleText.java" \
+  "$J/subtitle/SubtitleEntry.java" \
+  "$J/subtitle/WorldHint.java" \
+  "$J/subtitle/SubtitleTable.java" \
+  "$J/render/CreditsClipFade.java" \
+  "$HERE/stubs/sfmod/cinematic_subtitles/CinematicSubtitles.java" \
+  "$HERE/V120SelfTest.java"
+java -Djava.awt.headless=true -cp "$OUT18:$GSON:$SLF4J:$ROOT/src/main/resources" V120SelfTest

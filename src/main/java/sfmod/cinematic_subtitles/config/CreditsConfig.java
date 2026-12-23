@@ -45,6 +45,8 @@ public class CreditsConfig {
    private int clipY = 0;
    private int clipW = 0;
    private int clipH = 0;
+   /** v1.2.0：裁剪边界渐显 / 渐隐时长（秒，0 = 关闭；0.7 = 提前 0.7s 渐变、边界处 0.5）。 */
+   private double clipFade = 0.0;
 
    public SubtitleStyleConfig getTitleStyle() {
       return this.titleStyle;
@@ -316,6 +318,15 @@ public class CreditsConfig {
    /** v1.0.4：截断范围是否启用（宽高均 &gt; 0）。 */
    public boolean isClipEnabled() {
       return this.clipW > 0 && this.clipH > 0;
+   }
+
+   /** v1.2.0：裁剪边界渐变时长（秒，0 = 关闭）。 */
+   public double getClipFade() {
+      return this.clipFade;
+   }
+
+   public void setClipFade(double clipFade) {
+      this.clipFade = Math.max(0.0, clipFade);
    }
 
    /**

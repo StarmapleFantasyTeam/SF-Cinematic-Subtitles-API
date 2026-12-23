@@ -4,15 +4,15 @@ license="MIT"
 
 [[mods]]
 modId="cinematic_subtitles"
-version="1.1.2"
+version="1.2.0"
 displayName="Cinematic Subtitles API"
 authors="ETBW_Team"
-description="电影级字幕 API —— 按时间轴逐句渲染字幕，支持 lrc/srt/json/sfst、一个文件混用多套样式整合为 CG、每行自定义字体样式与布局、行内着色与原版 mc 格式化、手动换行、任意正文行内图片与 GIF 动图、credits 图片占位、抖动/闪烁/炫光常驻动画、多字幕类型并发覆盖、三级字体兜底，全系列作品通用。"
+description="电影级字幕 API —— 按时间轴逐句渲染字幕，支持 lrc/srt/json/sfst、{segmentation:间隔秒} 分段呈现、一个文件混用多套样式整合为 CG、每行自定义字体样式与布局（内置开源黑体 Noto Sans SC）、行内着色与原版 mc 格式化、手动换行、任意正文行内图片与 GIF 动图、credits 图片占位/裁剪区域与边界渐显渐隐、抖动/闪烁/炫光常驻动画、发光像素去重抗条纹、多字幕类型并发覆盖、三级字体兜底，全系列作品通用。"
 
 [[dependencies.cinematic_subtitles]]
     modId="forge"
     mandatory=true
-    versionRange="[47.3,48)"
+    versionRange="[47.1,48)"
     ordering="NONE"
     side="BOTH"
 [[dependencies.cinematic_subtitles]]
