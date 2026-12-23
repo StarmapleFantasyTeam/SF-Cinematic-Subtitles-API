@@ -2,7 +2,9 @@
 
 对 `cinematic_subtitles-0.2.0.jar` 反编译后还原出的完整 Java 源码，并在其上持续迭代（0.2.1 → 1.0.1）。
 原模组：Forge `1.20.1` / `forge 47.x`、Java 17（class major 61）、MIT 许可、modId `cinematic_subtitles`、作者 ETBW_Team。
-本工程版本号统一为 **1.1.2**（`mods.toml` 与 `build.gradle`），便于和原版区分。
+本工程版本号统一为 **1.2.0**（`mods.toml` 与 `build.gradle`），便于和原版区分；1.20.1 单个 jar 同时兼容 Forge 47.x 与 NeoForge 47.1.x。
+
+> 🚀 **1.2.0 多版本成品见 [releases/1.2.0.md](releases/1.2.0.md)**（Forge 1.19.2 / 1.19.4 / 1.20.1、NeoForge 1.21.1）；后续版本移植规划见 [VERSION_ROADMAP.md](VERSION_ROADMAP.md)。
 
 > 📚 **第三方开发者请看 [examples/](examples/README.md)**：13 个功能模块各有独立的 Java 示例代码 + 描述文档，已通过 javac 编译验证。
 
