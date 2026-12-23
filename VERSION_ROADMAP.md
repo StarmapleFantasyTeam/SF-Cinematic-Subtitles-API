@@ -8,15 +8,14 @@
 | 版本 | 加载器 | 状态 | 说明 |
 | --- | --- | --- | --- |
 | **1.20.1** | Forge / NeoForge 47.1 双端 | **已交付 1.2.0** | 主线；`forge` 依赖已放宽至 `[47.1,48)`，一个 jar 同时兼容 Forge 47.x 与 NeoForge 47.1.x |
-| **1.21.1** | NeoForge | **1.2.0 同步中** | 四代独立字幕 API 前置库移植版，保留 6 个四代特有 dev/play 类 |
+| **1.21.1** | NeoForge | **已交付 1.2.0** | 四代独立字幕 API 前置库移植版，保留 6 个四代特有 dev/play 类 |
 
-## 新增计划（本次登记，暂不更新）
+## 新增计划（登记，暂不更新）
 
 | 版本 | 加载器 | Java | 移植性质 / 备注 |
 | --- | --- | --- | --- |
-| **1.20.4** | **NeoForge** | 21 | 以 1.21.1 NeoForge 为供体回移；`net.neoforged.*` 与 payload 体系相同，1.20.4 起与 Forge 硬分叉 |
-| **1.20.4** | **Forge** | 21 | 与 1.20.1 主线同源，适配 1.20.4 的渲染/注册签名；可与 NeoForge 1.20.4 共用纯 Java 核心层 |
 | **1.21.1** | **Forge** | 21 | 后续有更新点时加入移植计划；与 1.21.1 NeoForge 共享核心层，仅平台桥接层不同 |
+| **1.21.4 / 1.21.8 / 1.21.11** | NeoForge | 21 | 以 1.21.1 NeoForge 1.2.0 为供体逐级升级，不加内容保持 1.2.0 |
 
 ## 已完成版本
 
@@ -25,7 +24,9 @@
 | 1.19.2 | Forge | 17 | `cinematic_subtitles-1.2.0-forge1.19.2.jar` + 源码包 |
 | 1.19.4 | Forge | 17 | `cinematic_subtitles-1.2.0-forge1.19.4.jar` + 源码包 |
 | 1.20.1 | Forge + NeoForge 47.x | 17 | `cinematic_subtitles-1.2.0.jar` + 源码包 |
-| 1.21.1 | NeoForge | 21 | 1.1.2 已交付，1.2.0 同步中 |
+| **1.20.4** | Forge 49.x | 21 | `cinematic_subtitles-1.2.0-forge1.20.4.jar` + 源码包 |
+| **1.20.4** | NeoForge 20.4.x | 21 | `cinematic_subtitles-1.2.0-neoforge1.20.4.jar` + 源码包 |
+| 1.21.1 | NeoForge | 21 | `cinematic_subtitles-1.2.0-neoforge1.21.1.jar` + 源码包 |
 
 ## 后续梯队（沿用既有规划，暂不开工）
 
